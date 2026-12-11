@@ -1,0 +1,21 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #0f172a; background: #f8fafc; }
+a { color: #4f46e5; }
+.nav { display: flex; gap: 1rem; padding: .75rem 1.5rem; background: #fff; border-bottom: 1px solid #e2e8f0; }
+.nav__marchio { font-weight: 700; margin-right: auto; text-decoration: none; }
+.nav a[aria-current="page"], .laterale a[aria-current="page"] { font-weight: 700; }
+.contenuto { padding: 1.5rem; }
+.layout-admin { display: grid; grid-template-columns: 12rem 1fr; min-height: 100vh; }
+.laterale { display: flex; flex-direction: column; gap: .5rem; padding: 1.5rem 1rem; background: #1e1b4b; }
+.laterale a, .laterale__utente { color: #e0e7ff; }
+.laterale button { margin-top: auto; }
+.layout-auth { display: grid; place-items: center; min-height: 100vh; }
+.scheda { width: min(22rem, 90vw); padding: 2rem; background: #fff; border: 1px solid #e2e8f0; border-radius: .75rem; }
+.scheda form { display: grid; gap: .5rem; }
+.contatori { display: flex; gap: 1rem; }
+.contatori p { flex: 1; margin: 0; padding: 1rem; background: #fff; border: 1px solid #e2e8f0; border-radius: .5rem; }
+.contatori strong { display: block; font-size: 1.75rem; }
+.notifiche { position: fixed; right: 1rem; bottom: 1rem; display: grid; gap: .5rem; }
+.notifica { padding: .75rem 1rem; border-radius: .5rem; color: #fff; background: #334155; }
+.notifica--successo { background: #15803d; }
+.notifica--errore { background: #b91c1c; }
